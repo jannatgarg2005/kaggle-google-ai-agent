@@ -3,7 +3,7 @@ PlacementCoach AI Pro is a Gemini-powered multi-tool AI career coach that helps 
 
 **AI Career-Coach for Engineering Placement Preparation**
 
-Technical concepts demonstrated
+Technical concepts 
 - Gemini API integration.
 - Custom function calling and automatic tool execution.
 - Stateful, multi-turn student profile memory.
